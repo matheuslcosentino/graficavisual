@@ -26,7 +26,7 @@ O status "Aberto agora / Intervalo / Fechado" usa os horários, considera o inte
 
 ## Antes de publicar
 
-1. Troque `https://SEU-DOMINIO.com.br` em `index.html` (og:image, canonical e og:url), `robots.txt` e `sitemap.xml`. O WhatsApp só mostra a imagem de compartilhamento com o domínio real.
+1. Domínio atual: `https://graficavisual.vercel.app`. Se mudar, troque em `index.html`, `robots.txt` e `sitemap.xml`.
 2. O site antigo, visualmarketing.com.br, hoje redireciona para o Instagram. Esse domínio pode ser apontado para este site.
 3. O Linktree ainda diz "26 anos". O site usa "28 anos", como na bio do Instagram e no Google.
 4. Atualize a nota do Google em `rating` de tempos em tempos.
