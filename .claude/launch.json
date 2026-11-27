@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "visual", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5540"], "port": 5540 }
+  ]
+}
